@@ -1,5 +1,3 @@
-Welcome to the jskidpix wiki!
-
 ## Keyboard
 
 Main modifier keys: Shift, Ctrl, Alt, Meta (^, ⌘, ⌥, ⇧). Many times they can be used together.
@@ -12,9 +10,9 @@ Main modifier keys: Shift, Ctrl, Alt, Meta (^, ⌘, ⌥, ⇧). Many times they c
 
 ## Miscellany
 
+* Open/Import image: drag file on to canvas.
 * Alt + (Save Disk Button): Crop and flatten transparency.
 * Ctrl + (Spray Paint Button): Hidden submenu to pick spray paint shape.
-
 
 ***
 
