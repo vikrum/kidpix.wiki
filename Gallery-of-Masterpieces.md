@@ -4,3 +4,28 @@
 
 # Gallery of Masterpieces
 
+<img width="606" alt="Screenshot 2023-12-08 at 11 47 44 AM" src="https://github.com/vikrum/kidpix/assets/291215/e6d749e1-f93c-4287-a98e-35b60c9ac849">
+<img width="613" alt="Screenshot 2023-12-08 at 11 46 45 AM" src="https://github.com/vikrum/kidpix/assets/291215/771e83cc-8b3c-4710-b095-6b4e55b8c862">
+<img width="611" alt="Screenshot 2023-12-08 at 11 45 46 AM" src="https://github.com/vikrum/kidpix/assets/291215/36bbdac1-6be7-477b-afe4-c76ad2411e67">
+<img width="618" alt="Screenshot 2023-12-08 at 11 49 49 AM" src="https://github.com/vikrum/kidpix/assets/291215/e88362ee-b91e-4d19-b45d-618ae4dc466d">
+<img width="607" alt="Screenshot 2023-12-08 at 11 46 03 AM" src="https://github.com/vikrum/kidpix/assets/291215/a06672d5-0dc4-4f58-b8ac-0a92cf04f59e">
+<img width="604" alt="Screenshot 2023-12-08 at 11 46 19 AM" src="https://github.com/vikrum/kidpix/assets/291215/2a89e66f-e42f-491e-bcde-24f074cc7ff0">
+<img width="603" alt="tnCY7" src="https://github.com/vikrum/kidpix/assets/291215/73250a1b-09a7-4420-9d96-e19e189565d5">
+<img width="618" alt="Screenshot 2023-12-08 at 11 46 59 AM" src="https://github.com/vikrum/kidpix/assets/291215/6d936e97-33ce-4216-be21-41f786e595f3">
+<img width="604" alt="Screenshot 2023-12-08 at 11 47 21 AM" src="https://github.com/vikrum/kidpix/assets/291215/5f82ff5e-78f2-46e6-922e-a97cd90655f3">
+<img width="611" alt="Screenshot 2023-12-08 at 11 48 20 AM" src="https://github.com/vikrum/kidpix/assets/291215/4de46a54-5020-40b1-9c93-cc9d3c1ec808">
+<img width="624" alt="Screenshot 2023-12-08 at 11 48 30 AM" src="https://github.com/vikrum/kidpix/assets/291215/930776e3-b7ca-4907-ab27-4073626834a9">
+<img width="586" alt="Screenshot 2023-12-08 at 11 48 47 AM" src="https://github.com/vikrum/kidpix/assets/291215/a62812f3-438b-4b49-9e2d-ccbed3b40a4a">
+<img width="615" alt="lH9b5" src="https://github.com/vikrum/kidpix/assets/291215/c84db860-642b-4d57-a783-7b62001e3d34">
+
+<img width="633" alt="Screenshot 2023-12-08 at 11 49 08 AM" src="https://github.com/vikrum/kidpix/assets/291215/5ea1f556-159e-4a8e-85a7-00c3b5e6048b">
+
+<img width="620" alt="Screenshot 2023-12-08 at 11 49 27 AM" src="https://github.com/vikrum/kidpix/assets/291215/7e30c0ac-4e3e-4ebb-9c93-678545471522">
+<img width="622" alt="3OvhX" src="https://github.com/vikrum/kidpix/assets/291215/35c6f1e8-ae6b-42a3-954e-95d91e528bf9">
+<img width="620" alt="TEym5" src="https://github.com/vikrum/kidpix/assets/291215/5c5b776d-a7a4-47d3-98d3-f07062c5408a">
+<img width="604" alt="Screenshot 2023-12-08 at 11 50 24 AM" src="https://github.com/vikrum/kidpix/assets/291215/0feae75d-7203-4fc5-a642-a7cb6c8f9882">
+
+
+
+
+
