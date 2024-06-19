@@ -25,6 +25,8 @@
 <img width="620" alt="TEym5" src="https://github.com/vikrum/kidpix/assets/291215/5c5b776d-a7a4-47d3-98d3-f07062c5408a">
 <img width="604" alt="Screenshot 2023-12-08 at 11 50 24 AM" src="https://github.com/vikrum/kidpix/assets/291215/0feae75d-7203-4fc5-a642-a7cb6c8f9882">
 
+![tumblr_92a9806eb536b7be93c8c196e26b3e01_4b73bb9b_2048](https://github.com/vikrum/kidpix/assets/291215/579c246d-0b25-44b7-8cba-4f69a76c8886)
+
 
 
 # Blog posts & Articles
