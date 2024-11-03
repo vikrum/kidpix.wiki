@@ -27,6 +27,7 @@
 
 ![tumblr_92a9806eb536b7be93c8c196e26b3e01_4b73bb9b_2048](https://github.com/vikrum/kidpix/assets/291215/579c246d-0b25-44b7-8cba-4f69a76c8886)
 
+<img width="590" alt="Screenshot 2024-11-02 at 9 37 29 PM" src="https://github.com/user-attachments/assets/c2bdadca-6051-40ca-98e9-6c34cc86a5b7">
 
 
 # Blog posts & Articles
