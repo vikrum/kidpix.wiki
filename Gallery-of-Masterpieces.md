@@ -35,7 +35,7 @@
 * [(Boingboing) You can relive the 1990s by playing with Kid Pix in your browser](https://boingboing.net/2021/08/08/you-can-relive-the-1990s-by-playing-with-kid-pix-in-your-browser.html)
 * [(Input) This in-browser ‘Kid Pix 1.0’ is the perfect bump of internet nostalgia](https://www.inverse.com/input/tech/this-in-browser-kid-pix-10-is-the-perfect-bump-of-internet-nostalgia)
 * [(Polygon) Artists somehow keep making masterpieces with Kid Pix and MS Paint](https://www.polygon.com/23273561/kid-pix-ms-paint-masterpieces)
-[(Gizmodo) Pioneering Paint App KidPix Is Back and Ready To Run in Your Browser](https://gizmodo.com/pioneering-paint-app-kidpix-is-back-and-ready-to-run-in-1847428585)
+* [(Gizmodo) Pioneering Paint App KidPix Is Back and Ready To Run in Your Browser](https://gizmodo.com/pioneering-paint-app-kidpix-is-back-and-ready-to-run-in-1847428585)
 * [(500ish) Kid Pixelated](https://medium.com/@mgs/kid-pixelated-b6dd972d1bd2)
 * [(TheNextWeb) Everyone should mess with this painting app from the 80s](https://thenextweb.com/news/kid-pix-paint-app-nostalgia-browser)
 * [(ItsNiceThat) Embrace the 90s again with Kid Pix’s web app](https://www.itsnicethat.com/news/kidpix-digital-090821)
