@@ -30,6 +30,9 @@
 <img width="590" alt="Screenshot 2024-11-02 at 9 37 29 PM" src="https://github.com/user-attachments/assets/c2bdadca-6051-40ca-98e9-6c34cc86a5b7">
 
 
+<img width="592" alt="Screenshot 2025-03-30 at 7 24 46 PM" src="https://github.com/user-attachments/assets/31aca4fa-fc06-4d20-bb24-b3882dce9902" />
+
+
 # Blog posts & Articles
 * [(The Verge) Draw like it’s 1989 with this Kid Pix web app](https://www.theverge.com/tldr/2021/8/4/22610448/kid-pix-html-port-web-art-drawing-memories)
 * [(Boingboing) You can relive the 1990s by playing with Kid Pix in your browser](https://boingboing.net/2021/08/08/you-can-relive-the-1990s-by-playing-with-kid-pix-in-your-browser.html)
