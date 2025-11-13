@@ -32,6 +32,9 @@
 
 <img width="592" alt="Screenshot 2025-03-30 at 7 24 46 PM" src="https://github.com/user-attachments/assets/31aca4fa-fc06-4d20-bb24-b3882dce9902" />
 
+<img width="598" height="523" alt="Screenshot 2025-11-12 at 11 02 09 PM" src="https://github.com/user-attachments/assets/477f0a4b-c806-45c9-a5fa-470664e3212d" />
+
+
 
 # Blog posts & Articles
 * [(The Verge) Draw like it’s 1989 with this Kid Pix web app](https://www.theverge.com/tldr/2021/8/4/22610448/kid-pix-html-port-web-art-drawing-memories)
