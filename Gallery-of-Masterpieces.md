@@ -34,6 +34,15 @@
 
 <img width="598" height="523" alt="Screenshot 2025-11-12 at 11 02 09 PM" src="https://github.com/user-attachments/assets/477f0a4b-c806-45c9-a5fa-470664e3212d" />
 
+<img width="602" height="713" alt="Screenshot 2026-10-03 at 16 03 50" src="https://github.com/user-attachments/assets/9a9cb7eb-6213-43ba-b6cd-d889756c8fc0" />
+
+<img width="594" height="467" alt="Screenshot 2026-10-03 at 16 01 08" src="https://github.com/user-attachments/assets/e91459c7-7645-4489-9059-eb2fec66e3cc" />
+
+<img width="590" height="467" alt="Screenshot 2026-10-03 at 16 00 01" src="https://github.com/user-attachments/assets/63946e5e-28d0-4905-bfe9-6609304a33a6" />
+
+<img width="600" height="751" alt="Screenshot 2026-10-03 at 15 59 29" src="https://github.com/user-attachments/assets/fbb71564-1cb1-4310-a963-c2d3c02633fc" />
+
+<img width="597" height="557" alt="Screenshot 2026-10-03 at 15 59 09" src="https://github.com/user-attachments/assets/1caee651-2015-45fc-9d8d-fe47573c1030" />
 
 
 # Blog posts & Articles
